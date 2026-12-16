@@ -115,22 +115,6 @@ def render() -> str:
     if not author_counts:
         lines.append("| - | 暂无数据 | - | - |")
 
-    lines.extend(
-        [
-            "",
-            "## 最近更新文档",
-            "",
-            "| 文档 | 作者 | 更新时间 |",
-            "| --- | --- | --- |",
-        ]
-    )
-    recent = sorted(docs, key=lambda d: (d["updated"], d["rel"]), reverse=True)[:10]
-    for doc in recent:
-        authors = "、".join(doc["authors"]) or "-"
-        lines.append(
-            f"| [{cell(doc['title'])}]({doc['rel']}) | {cell(authors)} | {doc['updated'] or '-'} |"
-        )
-
     lines.extend(["", "## 热门文章", ""])
     pageviews = load_pageviews()
     if pageviews:
@@ -151,6 +135,22 @@ def render() -> str:
     else:
         lines.append(
             "匿名浏览统计服务（自托管、无需登录、按天匿名哈希去重）尚未接入，接入后将在此展示累计浏览量 Top 10。"
+        )
+
+    lines.extend(
+        [
+            "",
+            "## 最近更新文档",
+            "",
+            "| 文档 | 作者 | 更新时间 |",
+            "| --- | --- | --- |",
+        ]
+    )
+    recent = sorted(docs, key=lambda d: (d["updated"], d["rel"]), reverse=True)[:10]
+    for doc in recent:
+        authors = "、".join(doc["authors"]) or "-"
+        lines.append(
+            f"| [{cell(doc['title'])}]({doc['rel']}) | {cell(authors)} | {doc['updated'] or '-'} |"
         )
 
     lines.extend(
