@@ -25,7 +25,7 @@ updated: 2026-12-16
 !!! danger "必读"
     **请总是使用 AI 工具更新本知识库。**
 
-- **目录结构**：一级目录英文、导航中文；导航顺序为首页 → 排行榜单 → 知识库迭代更新准则（必读）→ 新人指南 → 知识资料 → 业务资料 → 前沿洞察 → 建模仿真 → 专利技术；业务资料按技术名/项目名设二级目录，每目录有 `index.md` 检索文档。
+- **目录结构**：一级目录英文、导航中文；导航顺序为首页 → 排行榜单 → 知识库迭代更新准则（必读）→ 新人指南 → 知识资料 → 业务资料 → 前沿洞察 → 专利技术 → 建模仿真；业务资料按技术名/项目名设二级目录，每目录有 `index.md` 检索文档。
 - **Markdown 标准**：所有文档必须有 front matter 与作者信息，作者写法为 `姓名(工号)`（半角括号，首字母 + 8 位数字），允许多位作者（`authors` 列表）。
 - **文件处理**：纯文本材料统一为 Markdown；独立 PPT 等二进制材料配 ≤200 字简介文档并附链接；材料文件集中存放在 `docs/assets/materials/`。
 - **完整规则**：[知识库迭代更新准则（必读）](guidelines.md)
@@ -38,8 +38,8 @@ updated: 2026-12-16
 | [knowledge/](knowledge/index.md) | 知识资料 | 技术知识与教程正文 |
 | [business-materials/](business-materials/index.md) | 业务资料 | 按技术/项目归档的业务材料与检索文档 |
 | [insights/](insights/index.md) | 前沿洞察 | SOTA模型趋势、场景负载洞察、技术洞察 |
-| [modeling-simulation/](modeling-simulation/index.md) | 建模仿真 | 负载定义系统、负载定义芯片 |
 | [patents/](patents/index.md) | 专利技术 | 标准专利、非标准专利 |
+| [modeling-simulation/](modeling-simulation/index.md) | 建模仿真 | 负载定义系统、负载定义芯片 |
 | [排行榜单](leaderboard.md) | 排行榜单 | 每日自动更新的贡献与热门榜 |
 | [知识库迭代更新准则（必读）](guidelines.md) | 知识库迭代更新准则（必读） | 人与 AI 共读的更新规则 |
 

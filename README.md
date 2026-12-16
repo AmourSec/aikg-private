@@ -18,8 +18,8 @@ docs/
 │   └── 99-templates/         # 知识点/ADR/基准模板 + 新人指南/检索文档/简介卡模板
 ├── business-materials/       # 业务资料（按技术名/项目名设二级目录；每目录有 index.md）
 ├── insights/                 # 前沿洞察（SOTA模型趋势 / 场景负载洞察 / 技术洞察）
-├── modeling-simulation/      # 建模仿真（负载定义系统 / 负载定义芯片）
 ├── patents/                  # 专利技术（标准专利 / 非标准专利）
+├── modeling-simulation/      # 建模仿真（负载定义系统 / 负载定义芯片）
 └── assets/
     ├── images/               # 图片资源
     ├── javascripts/          # 本地 mermaid 等静态资源

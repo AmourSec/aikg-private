@@ -219,11 +219,11 @@ nav:
       - SOTA模型趋势及架构研究: insights/sota-model-trends/index.md
       - 新场景应用与计算负载输入洞察: insights/scenario-workloads/index.md
       - 技术洞察: insights/tech-insights/index.md
-  - 建模仿真:
-      - 概览: modeling-simulation/index.md
-      - 负载定义系统: modeling-simulation/workload-systems/index.md
-      - 负载定义芯片: modeling-simulation/workload-chips/index.md
   - 专利技术:
       - 概览: patents/index.md
       - 标准专利: patents/standard-patents/index.md
       - 非标准专利: patents/non-standard-patents/index.md
+  - 建模仿真:
+      - 概览: modeling-simulation/index.md
+      - 负载定义系统: modeling-simulation/workload-systems/index.md
+      - 负载定义芯片: modeling-simulation/workload-chips/index.md
