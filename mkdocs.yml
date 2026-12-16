@@ -53,6 +53,7 @@ markdown_extensions:
       custom_checkbox: true
 nav:
   - 首页: index.md
+  - 排行榜单: leaderboard.md
   - 新人指南:
       - 概览: onboarding/index.md
       - 软件团队新人指南（示例）: onboarding/software-team.md
@@ -225,5 +226,4 @@ nav:
       - 概览: patents/index.md
       - 标准专利: patents/standard-patents/index.md
       - 非标准专利: patents/non-standard-patents/index.md
-  - 排行榜单: leaderboard.md
   - 知识库迭代更新准则（必读）: guidelines.md
