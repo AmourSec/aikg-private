@@ -287,7 +287,7 @@ SKILL_DESCRIPTIONS = {
 def _normalize_doc_path(path: str) -> str:
     """Map legacy pre-restructure paths to the new docs/ layout."""
     if path in {"index.md", "guidelines.md", "leaderboard.md"} or path.startswith(
-        ("knowledge/", "onboarding/", "archive/", "insights/", "modeling-simulation/", "patents/")
+        ("knowledge/", "onboarding/", "business-materials/", "insights/", "modeling-simulation/", "patents/")
     ):
         return path
     return "knowledge/" + path
@@ -301,7 +301,7 @@ for _path in [
     "onboarding/software-team.md",
     "onboarding/hardware-team.md",
     "leaderboard.md",
-    "archive/index.md",
+    "business-materials/index.md",
     "insights/index.md",
     "modeling-simulation/index.md",
     "patents/index.md",

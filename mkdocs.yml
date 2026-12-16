@@ -204,16 +204,16 @@ nav:
           - 技术决策模板：从问题、证据到可追溯决策: knowledge/99-templates/adr.md
           - 基准实验报告模板：从问题设计到可复现实验: knowledge/99-templates/benchmark-report.md
           - 新人指南模板: knowledge/99-templates/onboarding.md
-          - 业务资料检索文档模板: knowledge/99-templates/archive-index.md
+          - 业务资料检索文档模板: knowledge/99-templates/business-materials-index.md
           - 独立材料简介卡模板: knowledge/99-templates/material-card.md
 
   - 业务资料:
-      - 概览: archive/index.md
+      - 概览: business-materials/index.md
       - 示例项目:
-          - 检索文档: archive/example-project/index.md
-          - 方案总结: archive/example-project/solution-summary.md
-          - 测试报告: archive/example-project/test-report.md
-          - 汇报材料简介: archive/example-project/presentation-card.md
+          - 检索文档: business-materials/example-project/index.md
+          - 方案总结: business-materials/example-project/solution-summary.md
+          - 测试报告: business-materials/example-project/test-report.md
+          - 汇报材料简介: business-materials/example-project/presentation-card.md
   - 前沿洞察:
       - 概览: insights/index.md
       - SOTA模型趋势及架构研究: insights/sota-model-trends/index.md

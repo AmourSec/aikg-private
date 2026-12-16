@@ -19,7 +19,7 @@ jobs:
           cache: pip
       - name: Install dependencies
         run: pip install -r requirements.txt
-      - name: Validate rules (front matter, authors, links, archive index)
+      - name: Validate rules (front matter, authors, links, business-materials index)
         run: python scripts/validate_kb.py
       - name: Build strict
         run: mkdocs build --strict

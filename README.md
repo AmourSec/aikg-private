@@ -17,7 +17,7 @@ docs/
 ├── knowledge/                # 知识资料（原有全部知识内容迁入）
 │   ├── 01-getting-started/ ... 12-hardware-basics/
 │   └── 99-templates/         # 知识点/ADR/基准模板 + 新人指南/检索文档/简介卡模板
-├── archive/                  # 业务资料（按技术名/项目名设二级目录；每目录有 index.md）
+├── business-materials/       # 业务资料（按技术名/项目名设二级目录；每目录有 index.md）
 ├── insights/                 # 前沿洞察（SOTA模型趋势 / 场景负载洞察 / 技术洞察）
 ├── modeling-simulation/      # 建模仿真（负载定义系统 / 负载定义芯片）
 ├── patents/                  # 专利技术（标准专利 / 非标准专利）
@@ -45,7 +45,7 @@ mkdocs serve
 ## 校验与构建
 
 ```bash
-python scripts/validate_kb.py      # front matter、作者格式、相对链接、archive index 校验
+python scripts/validate_kb.py      # front matter、作者格式、相对链接、业务资料 index 校验
 python scripts/generate_llms_files.py
 mkdocs build --strict
 ```

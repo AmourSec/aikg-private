@@ -1,6 +1,6 @@
 ---
 title: 示例项目 · 检索文档
-doc_type: archive-index
+doc_type: business-materials-index
 status: draft
 owner: 示例项目组
 authors:

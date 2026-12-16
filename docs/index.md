@@ -36,7 +36,7 @@ updated: 2026-12-16
 |---|---|---|
 | [onboarding/](onboarding/index.md) | 新人指南 | 每团队一篇：技术栈、应知应会、学习路径、教程链接 |
 | [knowledge/](knowledge/index.md) | 知识资料 | 技术知识与教程正文 |
-| [archive/](archive/index.md) | 业务资料 | 按技术/项目归档的业务材料与检索文档 |
+| [business-materials/](business-materials/index.md) | 业务资料 | 按技术/项目归档的业务材料与检索文档 |
 | [insights/](insights/index.md) | 前沿洞察 | SOTA模型趋势、场景负载洞察、技术洞察 |
 | [modeling-simulation/](modeling-simulation/index.md) | 建模仿真 | 负载定义系统、负载定义芯片 |
 | [patents/](patents/index.md) | 专利技术 | 标准专利、非标准专利 |

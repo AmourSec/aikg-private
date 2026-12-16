@@ -7,7 +7,7 @@ Checks:
 2. Every author matches 姓名(工号), half-width parentheses, employee id = letter + 8 digits.
 3. The singular `author` field is not used in front matter.
 4. Relative Markdown/image links resolve to existing files.
-5. Required root entries exist and every archive/<subdir>/ has index.md.
+5. Required root entries exist and every business-materials/<subdir>/ has index.md.
 """
 
 from __future__ import annotations
@@ -29,7 +29,7 @@ REQUIRED_PATHS = (
     "leaderboard.md",
     "onboarding/index.md",
     "knowledge/index.md",
-    "archive/index.md",
+    "business-materials/index.md",
     "insights/index.md",
     "modeling-simulation/index.md",
     "patents/index.md",
@@ -71,11 +71,11 @@ def main() -> int:
         if not (DOCS / rel).is_file():
             errors.append(f"missing required file: docs/{rel}")
 
-    archive = DOCS / "archive"
-    if archive.is_dir():
-        for sub in sorted(p for p in archive.iterdir() if p.is_dir()):
+    business_materials = DOCS / "business-materials"
+    if business_materials.is_dir():
+        for sub in sorted(p for p in business_materials.iterdir() if p.is_dir()):
             if not (sub / "index.md").is_file():
-                errors.append(f"archive directory missing index.md: {sub.relative_to(ROOT)}")
+                errors.append(f"business-materials directory missing index.md: {sub.relative_to(ROOT)}")
 
     for path in md_files:
         text = path.read_text(encoding="utf-8")

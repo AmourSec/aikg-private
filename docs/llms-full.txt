@@ -135,17 +135,17 @@ Use this file as a compact ingestion target when an AI system cannot crawl the f
 - knowledge/99-templates/knowledge-note.md - 知识点模板：从概念解释到 AI 可读卡片
 - knowledge/99-templates/adr.md - 技术决策模板：从问题、证据到可追溯决策
 - knowledge/99-templates/benchmark-report.md - 基准实验报告模板：从问题设计到可复现实验
-- archive/example-project/index.md - 示例项目 · 检索文档
-- archive/example-project/presentation-card.md - 示例项目汇报材料简介
-- archive/example-project/solution-summary.md - 示例项目方案总结
-- archive/example-project/test-report.md - 示例项目测试报告
-- archive/index.md - 业务资料
+- business-materials/example-project/index.md - 示例项目 · 检索文档
+- business-materials/example-project/presentation-card.md - 示例项目汇报材料简介
+- business-materials/example-project/solution-summary.md - 示例项目方案总结
+- business-materials/example-project/test-report.md - 示例项目测试报告
+- business-materials/index.md - 业务资料
 - guidelines.md - 知识库迭代更新准则（必读）
 - insights/index.md - 前沿洞察
 - insights/scenario-workloads/index.md - 新场景应用与计算负载输入洞察
 - insights/sota-model-trends/index.md - SOTA模型趋势及架构研究
 - insights/tech-insights/index.md - 技术洞察
-- knowledge/99-templates/archive-index.md - 业务资料检索文档模板
+- knowledge/99-templates/business-materials-index.md - 业务资料检索文档模板
 - knowledge/99-templates/material-card.md - 独立材料简介卡模板
 - knowledge/99-templates/onboarding.md - 新人指南模板
 - knowledge/index.md - 首页
@@ -203,7 +203,7 @@ updated: 2026-12-16
 |---|---|---|
 | [onboarding/](onboarding/index.md) | 新人指南 | 每团队一篇：技术栈、应知应会、学习路径、教程链接 |
 | [knowledge/](knowledge/index.md) | 知识资料 | 技术知识与教程正文 |
-| [archive/](archive/index.md) | 业务资料 | 按技术/项目归档的业务材料与检索文档 |
+| [business-materials/](business-materials/index.md) | 业务资料 | 按技术/项目归档的业务材料与检索文档 |
 | [insights/](insights/index.md) | 前沿洞察 | SOTA模型趋势、场景负载洞察、技术洞察 |
 | [modeling-simulation/](modeling-simulation/index.md) | 建模仿真 | 负载定义系统、负载定义芯片 |
 | [patents/](patents/index.md) | 专利技术 | 标准专利、非标准专利 |
@@ -101999,8 +101999,8 @@ Benchmark report 不应该替代 ADR。
 
 # Document: 示例项目 · 检索文档
 
-Source: docs/archive/example-project/index.md
-URL: http://kb.internal/archive/example-project/
+Source: docs/business-materials/example-project/index.md
+URL: http://kb.internal/business-materials/example-project/
 status: draft
 owner: 示例项目组
 updated: 2026-12-16
@@ -102021,8 +102021,8 @@ updated: 2026-12-16
 
 # Document: 示例项目汇报材料简介
 
-Source: docs/archive/example-project/presentation-card.md
-URL: http://kb.internal/archive/example-project/presentation-card/
+Source: docs/business-materials/example-project/presentation-card.md
+URL: http://kb.internal/business-materials/example-project/presentation-card/
 status: draft
 owner: 示例项目组
 updated: 2026-12-16
@@ -102039,8 +102039,8 @@ updated: 2026-12-16
 
 # Document: 示例项目方案总结
 
-Source: docs/archive/example-project/solution-summary.md
-URL: http://kb.internal/archive/example-project/solution-summary/
+Source: docs/business-materials/example-project/solution-summary.md
+URL: http://kb.internal/business-materials/example-project/solution-summary/
 status: draft
 owner: 示例项目组
 updated: 2026-12-16
@@ -102065,8 +102065,8 @@ updated: 2026-12-16
 
 # Document: 示例项目测试报告
 
-Source: docs/archive/example-project/test-report.md
-URL: http://kb.internal/archive/example-project/test-report/
+Source: docs/business-materials/example-project/test-report.md
+URL: http://kb.internal/business-materials/example-project/test-report/
 status: draft
 owner: 示例项目组
 updated: 2026-12-16
@@ -102090,8 +102090,8 @@ updated: 2026-12-16
 
 # Document: 业务资料
 
-Source: docs/archive/index.md
-URL: http://kb.internal/archive/
+Source: docs/business-materials/index.md
+URL: http://kb.internal/business-materials/
 status: reviewed
 owner: 知识库维护组
 updated: 2026-12-16
@@ -102144,7 +102144,7 @@ updated: 2026-12-16
 | `docs/guidelines.md` | 知识库迭代更新准则（必读） | 本文件；排在排行榜单之后 |
 | `docs/onboarding/` | 新人指南 | 每个团队一篇 Markdown：技术栈、应知应会、学习路径、教程链接；一级业务目录第一位 |
 | `docs/knowledge/` | 知识资料 | 技术知识与教程正文；保留原编号子目录 |
-| `docs/archive/` | 业务资料 | 按技术名或项目名设二级目录，归档业务材料 |
+| `docs/business-materials/` | 业务资料 | 按技术名或项目名设二级目录，归档业务材料 |
 | `docs/insights/` | 前沿洞察 | 二级目录：SOTA模型趋势及架构研究、新场景应用与计算负载输入洞察、技术洞察 |
 | `docs/modeling-simulation/` | 建模仿真 | 二级目录：负载定义系统、负载定义芯片 |
 | `docs/patents/` | 专利技术 | 二级目录：标准专利、非标准专利 |
@@ -102153,7 +102153,7 @@ updated: 2026-12-16
 - 导航顺序固定为：**首页 → 排行榜单 → 知识库迭代更新准则（必读）→ 新人指南 → 知识资料 → 业务资料 → 前沿洞察 → 建模仿真 → 专利技术**。
 - 左侧大纲导航每一级目录默认折叠，单击展开/收起。
 
-### 1.2 业务资料（`archive/`）目录规则
+### 1.2 业务资料（`business-materials/`）目录规则
 
 - 二级目录按**技术名称或项目名称**划分，具体分类口径由各团队讨论确定。
 - 每个二级目录必须包含一篇 `index.md` 作为**检索文档**：列出该目录下每条内容的一句话介绍与跳转链接，链接指向同级目录下的 Markdown 文档。
@@ -102223,6 +102223,7 @@ authors:
 2. 本地运行校验：`python scripts/validate_kb.py` 与 `mkdocs build --strict`。
 3. 提 MR 评审；合并后由 CI 自动构建站点。
 4. 规则新增/修改：同步更新本文件、模板与 CI 校验。
+5. **提需求**：可以向知识库提需求，方法是在 Git 仓库中提交 Issue，说明背景、需求内容与期望结果，由维护者跟进处理。
 
 ---
 
@@ -102288,8 +102289,8 @@ updated: 2026-12-16
 
 # Document: 业务资料检索文档模板
 
-Source: docs/knowledge/99-templates/archive-index.md
-URL: http://kb.internal/knowledge/99-templates/archive-/
+Source: docs/knowledge/99-templates/business-materials-index.md
+URL: http://kb.internal/knowledge/99-templates/business-materials-/
 domain: template
 status: reviewed
 owner: 知识库维护组
@@ -102297,7 +102298,7 @@ updated: 2026-12-16
 
 # <项目或技术名称> · 检索文档
 
-> 使用说明：复制本模板到 `docs/archive/<项目或技术名称>/index.md`。每条内容给出一句话介绍与跳转链接，链接指向同级目录下的 Markdown 文档。本文件既作目录，也作 AI 检索入口。
+> 使用说明：复制本模板到 `docs/business-materials/<项目或技术名称>/index.md`。每条内容给出一句话介绍与跳转链接，链接指向同级目录下的 Markdown 文档。本文件既作目录，也作 AI 检索入口。
 
 本目录归档“<项目或技术名称>”的业务资料。
 
@@ -102326,7 +102327,7 @@ updated: 2026-12-16
 
 # <材料名称>简介
 
-> 使用说明：复制本模板到 `docs/archive/<项目或技术名称>/<材料名>.md`。用 **200 字以内**说明该文件是什么，文末附材料文件链接；材料原件存放在 `docs/assets/materials/<项目或技术名称>/`（或内网对象存储）。
+> 使用说明：复制本模板到 `docs/business-materials/<项目或技术名称>/<材料名>.md`。用 **200 字以内**说明该文件是什么，文末附材料文件链接；材料原件存放在 `docs/assets/materials/<项目或技术名称>/`（或内网对象存储）。
 
 在此用不超过 200 字概述材料的主题、适用场景、关键内容与使用注意事项。
 

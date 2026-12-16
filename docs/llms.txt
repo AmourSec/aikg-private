@@ -151,17 +151,17 @@ This repository is the Git source of truth for the department internal knowledge
 - [知识点模板：从概念解释到 AI 可读卡片](http://kb.internal/knowledge/99-templates/knowledge-note/): 知识点模板说明如何撰写 AI Infra 普通知识点文章，覆盖适用场景、最小模板、完整推荐模板、front matter、domain/doc_type/status/workload/system_layer/metrics/sources 字段、系统对象、成本模型、指标体系、适用范围、相关技术、Benchmark 方法、证据来源、AI-readable knowledge card、写作规则、常见误区和模板质量门禁。
 - [技术决策模板：从问题、证据到可追溯决策](http://kb.internal/knowledge/99-templates/adr/): 技术决策模板说明如何撰写 AI Infra ADR，覆盖使用场景、文件命名、状态流转、最小模板、完整推荐模板、decision question、context、workload contract、system scope、decision drivers、options、evidence matrix、benchmark evidence、evidence level、decision、consequences、cost model、reliability impact、implementation plan、rollout、rollback、confirmation、revisit condition、AI-readable ADR card、字段说明、写作规则、常见误区、质量门禁以及与知识点、Benchmark、Failure Case、Runbook 和 Paper Note 的关系。
 - [基准实验报告模板：从问题设计到可复现实验](http://kb.internal/knowledge/99-templates/benchmark-report/): 基准实验报告模板说明如何撰写 AI Infra benchmark report，覆盖 benchmark 类型、证据等级、最小模板、完整推荐模板、benchmark question、hypothesis、validity scope、workload contract、hardware/software/runtime environment、baseline、variants、primary/guardrail/debugging metrics、experiment design、warmup、repetitions、sweep、stop conditions、commands、run manifest、raw data、summary data、results、statistical treatment、profiler and bottleneck analysis、correctness and quality guardrails、cost and energy、conclusion、artifact index、AI-readable benchmark card、字段说明、写作规则、常见误区和质量门禁。
-- [示例项目 · 检索文档](http://kb.internal/archive/example-project/): 补充文档或模板。
-- [示例项目汇报材料简介](http://kb.internal/archive/example-project/presentation-card/): 补充文档或模板。
-- [示例项目方案总结](http://kb.internal/archive/example-project/solution-summary/): 补充文档或模板。
-- [示例项目测试报告](http://kb.internal/archive/example-project/test-report/): 补充文档或模板。
-- [业务资料](http://kb.internal/archive/): 补充文档或模板。
+- [示例项目 · 检索文档](http://kb.internal/business-materials/example-project/): 补充文档或模板。
+- [示例项目汇报材料简介](http://kb.internal/business-materials/example-project/presentation-card/): 补充文档或模板。
+- [示例项目方案总结](http://kb.internal/business-materials/example-project/solution-summary/): 补充文档或模板。
+- [示例项目测试报告](http://kb.internal/business-materials/example-project/test-report/): 补充文档或模板。
+- [业务资料](http://kb.internal/business-materials/): 补充文档或模板。
 - [知识库迭代更新准则（必读）](http://kb.internal/guidelines/): 补充文档或模板。
 - [前沿洞察](http://kb.internal/insights/): 补充文档或模板。
 - [新场景应用与计算负载输入洞察](http://kb.internal/insights/scenario-workloads/): 补充文档或模板。
 - [SOTA模型趋势及架构研究](http://kb.internal/insights/sota-model-trends/): 补充文档或模板。
 - [技术洞察](http://kb.internal/insights/tech-insights/): 补充文档或模板。
-- [业务资料检索文档模板](http://kb.internal/knowledge/99-templates/archive-/): 补充文档或模板。
+- [业务资料检索文档模板](http://kb.internal/knowledge/99-templates/business-materials-/): 补充文档或模板。
 - [独立材料简介卡模板](http://kb.internal/knowledge/99-templates/material-card/): 补充文档或模板。
 - [新人指南模板](http://kb.internal/knowledge/99-templates/onboarding/): 补充文档或模板。
 - [首页](http://kb.internal/knowledge/): 补充文档或模板。
@@ -311,17 +311,17 @@ Prefer Markdown source when exact wording, metadata, or citations are needed.
 - [knowledge/99-templates/knowledge-note.md](https://raw.githubusercontent.com/AmourSec/aikg-private/master/docs/knowledge/99-templates/knowledge-note.md)
 - [knowledge/99-templates/adr.md](https://raw.githubusercontent.com/AmourSec/aikg-private/master/docs/knowledge/99-templates/adr.md)
 - [knowledge/99-templates/benchmark-report.md](https://raw.githubusercontent.com/AmourSec/aikg-private/master/docs/knowledge/99-templates/benchmark-report.md)
-- [archive/example-project/index.md](https://raw.githubusercontent.com/AmourSec/aikg-private/master/docs/archive/example-project/index.md)
-- [archive/example-project/presentation-card.md](https://raw.githubusercontent.com/AmourSec/aikg-private/master/docs/archive/example-project/presentation-card.md)
-- [archive/example-project/solution-summary.md](https://raw.githubusercontent.com/AmourSec/aikg-private/master/docs/archive/example-project/solution-summary.md)
-- [archive/example-project/test-report.md](https://raw.githubusercontent.com/AmourSec/aikg-private/master/docs/archive/example-project/test-report.md)
-- [archive/index.md](https://raw.githubusercontent.com/AmourSec/aikg-private/master/docs/archive/index.md)
+- [business-materials/example-project/index.md](https://raw.githubusercontent.com/AmourSec/aikg-private/master/docs/business-materials/example-project/index.md)
+- [business-materials/example-project/presentation-card.md](https://raw.githubusercontent.com/AmourSec/aikg-private/master/docs/business-materials/example-project/presentation-card.md)
+- [business-materials/example-project/solution-summary.md](https://raw.githubusercontent.com/AmourSec/aikg-private/master/docs/business-materials/example-project/solution-summary.md)
+- [business-materials/example-project/test-report.md](https://raw.githubusercontent.com/AmourSec/aikg-private/master/docs/business-materials/example-project/test-report.md)
+- [business-materials/index.md](https://raw.githubusercontent.com/AmourSec/aikg-private/master/docs/business-materials/index.md)
 - [guidelines.md](https://raw.githubusercontent.com/AmourSec/aikg-private/master/docs/guidelines.md)
 - [insights/index.md](https://raw.githubusercontent.com/AmourSec/aikg-private/master/docs/insights/index.md)
 - [insights/scenario-workloads/index.md](https://raw.githubusercontent.com/AmourSec/aikg-private/master/docs/insights/scenario-workloads/index.md)
 - [insights/sota-model-trends/index.md](https://raw.githubusercontent.com/AmourSec/aikg-private/master/docs/insights/sota-model-trends/index.md)
 - [insights/tech-insights/index.md](https://raw.githubusercontent.com/AmourSec/aikg-private/master/docs/insights/tech-insights/index.md)
-- [knowledge/99-templates/archive-index.md](https://raw.githubusercontent.com/AmourSec/aikg-private/master/docs/knowledge/99-templates/archive-index.md)
+- [knowledge/99-templates/business-materials-index.md](https://raw.githubusercontent.com/AmourSec/aikg-private/master/docs/knowledge/99-templates/business-materials-index.md)
 - [knowledge/99-templates/material-card.md](https://raw.githubusercontent.com/AmourSec/aikg-private/master/docs/knowledge/99-templates/material-card.md)
 - [knowledge/99-templates/onboarding.md](https://raw.githubusercontent.com/AmourSec/aikg-private/master/docs/knowledge/99-templates/onboarding.md)
 - [knowledge/index.md](https://raw.githubusercontent.com/AmourSec/aikg-private/master/docs/knowledge/index.md)
