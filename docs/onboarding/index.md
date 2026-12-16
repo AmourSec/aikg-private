@@ -15,9 +15,7 @@ updated: 2026-12-16
 
 ## 二级目录导航
 
-- [装备](equipment/index.md)：入职与研发所需的装备清单、领取与配置指引
-- [工具](tools/index.md)：常用研发、协作与效率工具及使用指引
-- [流程一指禅](process-one-pager/index.md)：常用流程一页速查
+- [装备、工具、流程](equipment-tools-process/ai-llm-service-access.md)：当前包含《部门内AI大模型服务接入教程》
 
 ## 团队导航
 

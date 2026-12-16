@@ -13,9 +13,7 @@ docs/
 ├── guidelines.md             # 知识库迭代更新准则（必读）
 ├── leaderboard.md            # 排行榜单（与一级目录同级，每日更新）
 ├── onboarding/               # 新人指南（一级业务目录第一位；每团队一篇）
-│   ├── equipment/            # 装备
-│   ├── tools/                # 工具
-│   └── process-one-pager/    # 流程一指禅
+│   └── equipment-tools-process/ # 装备、工具、流程（当前收录：部门内AI大模型服务接入教程）
 ├── knowledge/                # 知识资料（原有全部知识内容迁入）
 │   ├── 01-getting-started/ ... 12-hardware-basics/
 │   └── 99-templates/         # 知识点/ADR/基准模板 + 新人指南/检索文档/简介卡模板

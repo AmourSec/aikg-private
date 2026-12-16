@@ -169,12 +169,10 @@ This repository is the Git source of truth for the department internal knowledge
 - [建模仿真](http://kb.internal/modeling-simulation/): 补充文档或模板。
 - [负载定义芯片](http://kb.internal/modeling-simulation/workload-chips/): 补充文档或模板。
 - [负载定义系统](http://kb.internal/modeling-simulation/workload-systems/): 补充文档或模板。
-- [装备](http://kb.internal/onboarding/equipment/): 补充文档或模板。
+- [部门内AI大模型服务接入教程](http://kb.internal/onboarding/equipment-tools-process/ai-llm-service-access/): 补充文档或模板。
 - [硬件团队新人指南（示例）](http://kb.internal/onboarding/hardware-team/): 补充文档或模板。
 - [新人指南](http://kb.internal/onboarding/): 补充文档或模板。
-- [流程一指禅](http://kb.internal/onboarding/process-one-pager/): 补充文档或模板。
 - [软件团队新人指南（示例）](http://kb.internal/onboarding/software-team/): 补充文档或模板。
-- [工具](http://kb.internal/onboarding/tools/): 补充文档或模板。
 - [专利技术](http://kb.internal/patents/): 补充文档或模板。
 - [非标准专利](http://kb.internal/patents/non-standard-patents/): 补充文档或模板。
 - [标准专利](http://kb.internal/patents/standard-patents/): 补充文档或模板。
@@ -332,12 +330,10 @@ Prefer Markdown source when exact wording, metadata, or citations are needed.
 - [modeling-simulation/index.md](https://raw.githubusercontent.com/AmourSec/aikg-private/master/docs/modeling-simulation/index.md)
 - [modeling-simulation/workload-chips/index.md](https://raw.githubusercontent.com/AmourSec/aikg-private/master/docs/modeling-simulation/workload-chips/index.md)
 - [modeling-simulation/workload-systems/index.md](https://raw.githubusercontent.com/AmourSec/aikg-private/master/docs/modeling-simulation/workload-systems/index.md)
-- [onboarding/equipment/index.md](https://raw.githubusercontent.com/AmourSec/aikg-private/master/docs/onboarding/equipment/index.md)
+- [onboarding/equipment-tools-process/ai-llm-service-access.md](https://raw.githubusercontent.com/AmourSec/aikg-private/master/docs/onboarding/equipment-tools-process/ai-llm-service-access.md)
 - [onboarding/hardware-team.md](https://raw.githubusercontent.com/AmourSec/aikg-private/master/docs/onboarding/hardware-team.md)
 - [onboarding/index.md](https://raw.githubusercontent.com/AmourSec/aikg-private/master/docs/onboarding/index.md)
-- [onboarding/process-one-pager/index.md](https://raw.githubusercontent.com/AmourSec/aikg-private/master/docs/onboarding/process-one-pager/index.md)
 - [onboarding/software-team.md](https://raw.githubusercontent.com/AmourSec/aikg-private/master/docs/onboarding/software-team.md)
-- [onboarding/tools/index.md](https://raw.githubusercontent.com/AmourSec/aikg-private/master/docs/onboarding/tools/index.md)
 - [patents/index.md](https://raw.githubusercontent.com/AmourSec/aikg-private/master/docs/patents/index.md)
 - [patents/non-standard-patents/index.md](https://raw.githubusercontent.com/AmourSec/aikg-private/master/docs/patents/non-standard-patents/index.md)
 - [patents/standard-patents/index.md](https://raw.githubusercontent.com/AmourSec/aikg-private/master/docs/patents/standard-patents/index.md)
