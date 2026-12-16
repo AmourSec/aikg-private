@@ -13,7 +13,7 @@ docs/
 ├── index.md                  # 首页（新人入口 + 展示更新准则）
 ├── guidelines.md             # 知识库迭代更新准则（必读）
 ├── leaderboard.md            # 排行榜单（与一级目录同级，每日更新）
-├── onboarding/               # 新人指南（导航第一位；每团队一篇）
+├── onboarding/               # 新人指南（一级业务目录第一位；每团队一篇）
 ├── knowledge/                # 知识资料（原有全部知识内容迁入）
 │   ├── 01-getting-started/ ... 12-hardware-basics/
 │   └── 99-templates/         # 知识点/ADR/基准模板 + 新人指南/检索文档/简介卡模板
