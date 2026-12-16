@@ -1,0 +1,229 @@
+site_name: 部门知识库
+site_description: 部门内网知识库：知识资料、业务资料、前沿洞察、建模仿真、专利技术
+site_url: https://amoursec.github.io/aikg-private/
+dev_addr: 127.0.0.1:8801
+extra_css:
+  - assets/stylesheets/extra.css
+theme:
+  name: material
+  language: zh
+  font: false
+  features:
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: blue
+plugins:
+  - search:
+      lang:
+        - en
+        - zh
+  - mermaid2:
+      javascript: assets/javascripts/mermaid.min.js
+      arguments:
+        startOnLoad: true
+        securityLevel: loose
+        flowchart:
+          useMaxWidth: true
+          htmlLabels: true
+          nodeSpacing: 28
+          rankSpacing: 42
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:mermaid2.fence_mermaid
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+nav:
+  - 首页: index.md
+  - 新人指南:
+      - 概览: onboarding/index.md
+      - 软件团队新人指南（示例）: onboarding/software-team.md
+      - 硬件团队新人指南（示例）: onboarding/hardware-team.md
+  - 知识资料:
+      - 概览: knowledge/index.md
+      - 知识地图: knowledge/knowledge-map.md
+      - 入门导读:
+          - 概览: knowledge/01-getting-started/index.md
+      - AI 计算工作负载基础:
+          - 概览: knowledge/02-ai-workloads/index.md
+          - AI 基础概念: knowledge/02-ai-workloads/ai-fundamentals.md
+          - Transformer 流程与原理: knowledge/02-ai-workloads/transformer.md
+          - 训练过程与原理: knowledge/02-ai-workloads/training-primer.md
+          - 推理过程与原理: knowledge/02-ai-workloads/inference-primer.md
+          - 多模态原理: knowledge/02-ai-workloads/multimodal-primer.md
+      - 硬件基础:
+          - 概览: knowledge/12-hardware-basics/index.md
+          - 通用硬件架构:
+              - GPU 架构基础: knowledge/12-hardware-basics/gpu-architecture-basics.md
+              - NPU 架构基础: knowledge/12-hardware-basics/npu-basics.md
+              - GPU 与 NPU 异同点: knowledge/12-hardware-basics/gpu-npu-comparison.md
+          - 昇腾平台与 CANN:
+              - Ascend 型号、SocVersion 与 NpuArch: knowledge/12-hardware-basics/ascend-npu-models.md
+              - Ascend 910 系列平台要点: knowledge/12-hardware-basics/ascend-910-series.md
+              - Ascend 950 系列平台要点: knowledge/12-hardware-basics/ascend-950-series.md
+              - Ascend/CANN 软件栈与开发入口: knowledge/12-hardware-basics/cann-stack.md
+          - 硬件知识沉淀:
+              - 硬件适配 AI Skills 样例: knowledge/12-hardware-basics/ai-skills-sample.md
+      - 推理系统与优化:
+          - 概览: knowledge/03-inference-systems/index.md
+          - 推理请求生命周期: knowledge/03-inference-systems/request-lifecycle.md
+          - Prefill 与 Decode: knowledge/03-inference-systems/prefill-decode.md
+          - 指标体系: knowledge/03-inference-systems/metrics.md
+          - Batching: knowledge/03-inference-systems/batching.md
+          - KV Cache: knowledge/03-inference-systems/kv-cache.md
+          - PagedAttention: knowledge/03-inference-systems/paged-attention.md
+          - Prefix Cache: knowledge/03-inference-systems/prefix-cache.md
+          - 调度策略: knowledge/03-inference-systems/scheduling.md
+          - 量化推理: knowledge/03-inference-systems/quantization.md
+          - Speculative Decoding: knowledge/03-inference-systems/speculative-decoding.md
+          - Prefill/Decode 分离部署: knowledge/03-inference-systems/prefill-decode-disaggregation.md
+          - MoE 模型推理优化: knowledge/03-inference-systems/moe-inference-optimization.md
+          - EP Size 与大 EP / 小 EP: knowledge/03-inference-systems/ep-size-large-small-ep.md
+          - 单机推理服务架构: knowledge/03-inference-systems/single-node-serving-architecture.md
+          - 多机分布式推理: knowledge/03-inference-systems/distributed-inference.md
+          - 缓存体系: knowledge/03-inference-systems/cache-system.md
+          - Benchmark 方法: knowledge/03-inference-systems/benchmark-methodology.md
+          - vLLM: knowledge/03-inference-systems/vllm.md
+          - TensorRT-LLM: knowledge/03-inference-systems/tensorrt-llm.md
+          - SGLang: knowledge/03-inference-systems/sglang.md
+          - RAG 与 Agent 推理负载: knowledge/03-inference-systems/rag-agent-workloads.md
+          - Benchmark 方法与性能剖析: knowledge/03-inference-systems/benchmark-profiling.md
+      - 训练系统与优化:
+          - 概览: knowledge/04-training-systems/index.md
+          - 训练任务生命周期: knowledge/04-training-systems/training-lifecycle.md
+          - 数据输入与 Data Pipeline: knowledge/04-training-systems/data-pipeline.md
+          - 训练数据混合、采样与有效 Token: knowledge/04-training-systems/training-data-mixing-sampling-effective-tokens.md
+          - Batch、Micro-batch 与 Gradient Accumulation: knowledge/04-training-systems/batch-gradient-accumulation.md
+          - 大词表输出层、Logits 与 Cross Entropy 系统优化: knowledge/04-training-systems/vocab-output-cross-entropy.md
+          - 显存组成与优化总览: knowledge/04-training-systems/memory-composition-optimization.md
+          - Backward、Autograd Graph 与梯度生命周期: knowledge/04-training-systems/backward-autograd-gradient-lifecycle.md
+          - 分布式训练启动与运行时：torchrun、Rank、Process Group 与 NCCL: knowledge/04-training-systems/distributed-training-runtime.md
+          - Collective 通信原语与通信量模型: knowledge/04-training-systems/collective-communication-primitives.md
+          - Data Parallel 与梯度同步: knowledge/04-training-systems/data-parallel-gradient-sync.md
+          - ZeRO 与 FSDP: knowledge/04-training-systems/zero-fsdp.md
+          - Tensor Parallel: knowledge/04-training-systems/tensor-parallel.md
+          - Sequence Parallel 与 Context Parallel: knowledge/04-training-systems/sequence-context-parallel.md
+          - Pipeline Parallel: knowledge/04-training-systems/pipeline-parallel.md
+          - Expert Parallel 与 MoE 训练: knowledge/04-training-systems/expert-parallel-moe-training.md
+          - 并行策略组合：3D/4D/5D Parallelism: knowledge/04-training-systems/hybrid-parallelism-composition.md
+          - Activation Checkpointing: knowledge/04-training-systems/activation-checkpointing.md
+          - 混合精度训练: knowledge/04-training-systems/mixed-precision-training.md
+          - 训练稳定性与数值异常：NaN、Inf、Loss Spike 与梯度健康: knowledge/04-training-systems/training-stability-numerical-debugging.md
+          - 通信与计算重叠: knowledge/04-training-systems/communication-computation-overlap.md
+          - FLUX 通信重叠与 Kernel Fusion: knowledge/04-training-systems/flux-kernel-fusion.md
+          - Optimizer 与 Scheduler 系统成本: knowledge/04-training-systems/optimizer-scheduler-cost.md
+          - 参数高效微调：LoRA、QLoRA 与 Adapter 系统优化: knowledge/04-training-systems/parameter-efficient-finetuning-lora-qlora.md
+          - 后训练工作负载：SFT、DPO、RLHF 与 GRPO 系统视角: knowledge/04-training-systems/post-training-workloads-sft-dpo-rlhf-grpo.md
+          - Muon 优化器: knowledge/04-training-systems/muon-optimizer.md
+          - Evaluation、Validation 与 Checkpoint Selection: knowledge/04-training-systems/evaluation-validation-checkpoint-selection.md
+          - 训练可复现性、随机性与 Run Manifest: knowledge/04-training-systems/training-reproducibility-randomness-run-manifest.md
+          - Checkpoint、Resume 与容错: knowledge/04-training-systems/checkpoint-resume-fault-tolerance.md
+          - 训练性能指标与扩展效率: knowledge/04-training-systems/training-performance-metrics-scaling.md
+          - 训练性能剖析与 Benchmark: knowledge/04-training-systems/training-benchmark-profiling.md
+          - DeepSpeed、Megatron-LM 与 PyTorch FSDP: knowledge/04-training-systems/deepspeed-megatron-fsdp.md
+      - Kernel、算子与编译优化:
+          - 概览: knowledge/05-kernels-compilers/index.md
+          - Attention 机制与计算模式: knowledge/05-kernels-compilers/attention-computation-patterns.md
+          - Triton Kernel 编程: knowledge/05-kernels-compilers/triton.md
+          - TorchInductor 与 PyTorch 编译栈: knowledge/05-kernels-compilers/torchinductor.md
+          - MLIR 与 AI 编译 IR: knowledge/05-kernels-compilers/mlir-ai-compiler-ir.md
+          - TileLang：面向 AI Kernel 的 Tile 编程模型: knowledge/05-kernels-compilers/tilelang.md
+          - Ascend C 单算子开发流程与验证: knowledge/05-kernels-compilers/ascendc-operator-development.md
+          - MegaKernel、Persistent Kernel 与自动生成: knowledge/05-kernels-compilers/megakernel-persistent-automatic-generation.md
+      - AI 加速器与计算架构:
+          - 概览: knowledge/06-accelerators-architecture/index.md
+          - AI 加速器性能模型：算力、带宽与 Roofline: knowledge/06-accelerators-architecture/performance-model-roofline.md
+          - 计算单元：SIMT、Tensor Core 与矩阵引擎: knowledge/06-accelerators-architecture/compute-units-simt-tensorcore.md
+          - 存储层次：HBM、SRAM、Cache 与数据复用: knowledge/06-accelerators-architecture/memory-hierarchy-data-reuse.md
+          - 精度格式：FP16、BF16、FP8 与量化计算: knowledge/06-accelerators-architecture/precision-formats-low-bit-compute.md
+          - 互连与通信架构：PCIe、NVLink、CXL、RDMA 与 NoC: knowledge/06-accelerators-architecture/interconnect-communication-architecture.md
+          - 功耗、散热、频率与可靠性：从峰值算力到持续吞吐: knowledge/06-accelerators-architecture/power-thermal-reliability.md
+          - 架构取舍：GPU、NPU、TPU、ASIC 与 FPGA: knowledge/06-accelerators-architecture/accelerator-architecture-tradeoffs.md
+          - Workload Mapping：算子、Compiler、Runtime 与硬件执行: knowledge/06-accelerators-architecture/workload-mapping-compiler-runtime-interface.md
+      - 集群、网络、存储与调度:
+          - 概览: knowledge/07-cluster-infra/index.md
+          - AI 集群架构总览：节点、网络、存储与调度: knowledge/07-cluster-infra/ai-cluster-architecture-overview.md
+          - 调度系统与资源队列：Slurm、Kubernetes、Ray、Volcano 与 Kueue: knowledge/07-cluster-infra/scheduling-queues-resource-management.md
+          - GPU 拓扑、NUMA、MIG/MPS 与资源隔离: knowledge/07-cluster-infra/gpu-topology-numa-mig-mps-isolation.md
+          - RDMA 网络与 NCCL 拓扑：InfiniBand、RoCE 与拥塞控制: knowledge/07-cluster-infra/rdma-network-nccl-topology-congestion.md
+          - 存储、数据缓存与 Checkpoint：NVMe、并行文件系统与对象存储: knowledge/07-cluster-infra/storage-data-cache-checkpoint.md
+          - 环境可复现：镜像、驱动、CUDA 与依赖锁定: knowledge/07-cluster-infra/environment-reproducibility-containers.md
+          - 混合集群与多租户隔离：训练、推理、Notebook 与批处理共存: knowledge/07-cluster-infra/mixed-workload-multitenancy-isolation.md
+          - 资源利用率、碎片与容量治理：从 GPU 分配到有效吞吐: knowledge/07-cluster-infra/resource-utilization-fragmentation-capacity.md
+          - 节点生命周期与集群运维：交付、验收、入池、维护与下线: knowledge/07-cluster-infra/node-lifecycle-health-maintenance.md
+      - 性能分析、Benchmark 与容量建模:
+          - 概览: knowledge/08-benchmark-capacity/index.md
+          - 性能分析与 Benchmark 方法论：指标、实验设计与瓶颈定位: knowledge/08-benchmark-capacity/performance-analysis-benchmark-methodology.md
+          - 推理容量建模：QPS、并发、TTFT、TPOT 与 GPU 副本数: knowledge/08-benchmark-capacity/inference-capacity-modeling.md
+          - 训练容量建模：Tokens/s、Step Time、MFU 与扩展效率: knowledge/08-benchmark-capacity/training-capacity-scaling-efficiency.md
+          - Profiler 工具链与瓶颈定位：Nsight、PyTorch Profiler、DCGM、perf 与 eBPF: knowledge/08-benchmark-capacity/profiler-toolchain-bottleneck-analysis.md
+          - 昇腾 Profiling：msprof 与 CANN 性能数据采集分析: knowledge/08-benchmark-capacity/ascend-profiling-msprof.md
+          - Roofline 分析：算力、带宽与瓶颈上限: knowledge/08-benchmark-capacity/roofline-analysis-compute-bandwidth.md
+          - 排队模型与尾延迟：QPS、并发、利用率和 p99: knowledge/08-benchmark-capacity/queueing-model-tail-latency.md
+          - 能效、功耗与热限制：Power、Energy per Token 与持续吞吐: knowledge/08-benchmark-capacity/energy-power-thermal-benchmark.md
+          - Benchmark 负载设计与 Trace Replay：从玩具测试到真实 Workload: knowledge/08-benchmark-capacity/benchmark-workload-design-trace-replay.md
+          - A/B 对比、消融实验与性能回归检测: knowledge/08-benchmark-capacity/ab-testing-ablation-regression-detection.md
+          - 成本模型与单位经济性：Cost per Token、GPU Hour 与有效产出: knowledge/08-benchmark-capacity/cost-model-unit-economics.md
+          - Benchmark 数据治理与实验记录：Run Manifest、Raw Data 与可复现报告: knowledge/08-benchmark-capacity/benchmark-data-governance-run-records.md
+      - 可靠性、可观测性与故障复盘:
+          - 概览: knowledge/09-reliability-observability/index.md
+          - AI 系统可观测性总览：Metrics、Logs、Traces、Profiles 与 Events: knowledge/09-reliability-observability/observability-overview-signals.md
+          - SLO、SLI、错误预算与告警策略：从用户体验到行动门槛: knowledge/09-reliability-observability/slo-sli-error-budget-alerting.md
+          - AI 系统故障模式：GPU、NCCL、网络、存储与 Runtime: knowledge/09-reliability-observability/ai-failure-modes-gpu-nccl-network-storage.md
+          - Incident Response、Runbook 与故障复盘：从止血到可复现改进: knowledge/09-reliability-observability/incident-response-runbook-postmortem.md
+      - 论文复现与系统案例:
+          - 概览: knowledge/10-papers-cases/index.md
+          - AI 系统论文与架构：从论文贡献到可复现实验: knowledge/10-papers-cases/ai-system-architecture.md
+          - 技术决策记录：从 Benchmark 证据到可追溯选择: knowledge/10-papers-cases/adr.md
+          - 故障案例库：从失败复现到系统改进: knowledge/10-papers-cases/failure-cases.md
+      - 知识组织、模板与 AI 可读索引:
+          - 概览: knowledge/11-knowledge-index/index.md
+          - AI Skills 编写指南: knowledge/11-knowledge-index/skills-authoring-guide.md
+      - 模板:
+          - 知识点模板：从概念解释到 AI 可读卡片: knowledge/99-templates/knowledge-note.md
+          - 技术决策模板：从问题、证据到可追溯决策: knowledge/99-templates/adr.md
+          - 基准实验报告模板：从问题设计到可复现实验: knowledge/99-templates/benchmark-report.md
+          - 新人指南模板: knowledge/99-templates/onboarding.md
+          - 业务资料检索文档模板: knowledge/99-templates/archive-index.md
+          - 独立材料简介卡模板: knowledge/99-templates/material-card.md
+
+  - 业务资料:
+      - 概览: archive/index.md
+      - 示例项目:
+          - 检索文档: archive/example-project/index.md
+          - 方案总结: archive/example-project/solution-summary.md
+          - 测试报告: archive/example-project/test-report.md
+          - 汇报材料简介: archive/example-project/presentation-card.md
+  - 前沿洞察:
+      - 概览: insights/index.md
+      - SOTA模型趋势及架构研究: insights/sota-model-trends/index.md
+      - 新场景应用与计算负载输入洞察: insights/scenario-workloads/index.md
+      - 技术洞察: insights/tech-insights/index.md
+  - 建模仿真:
+      - 概览: modeling-simulation/index.md
+      - 负载定义系统: modeling-simulation/workload-systems/index.md
+      - 负载定义芯片: modeling-simulation/workload-chips/index.md
+  - 专利技术:
+      - 概览: patents/index.md
+      - 标准专利: patents/standard-patents/index.md
+      - 非标准专利: patents/non-standard-patents/index.md
+  - 排行榜单: leaderboard.md
+  - 知识库迭代更新准则（必读）: guidelines.md

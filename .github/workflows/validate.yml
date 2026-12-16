@@ -1,0 +1,25 @@
+name: Validate knowledge base
+
+on:
+  pull_request:
+  push:
+    branches: [master]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Validate rules (front matter, authors, links, archive index)
+        run: python scripts/validate_kb.py
+      - name: Build strict
+        run: mkdocs build --strict
