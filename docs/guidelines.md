@@ -109,6 +109,6 @@ authors:
 
 1. 使用 AI 工具或手工修改对应目录的 Markdown。
 2. 本地运行校验：`python scripts/validate_kb.py` 与 `mkdocs build --strict`。
-3. 提 MR 评审；合并后由 CI 自动构建站点。
+3. **分支与 MR**：Git 仓库不支持 fork，请基于 `master` 分支创建个人分支，提交更改之后再以 MR 的形式提交到 `master` 分支，各 LAB/模块接口人为 committer 完成检视、合入工作；合并后由 CI 自动构建站点。
 4. 规则新增/修改：同步更新本文件、模板与 CI 校验。
 5. **提需求**：可以向知识库提需求，方法是在 Git 仓库中提交 Issue，说明背景、需求内容与期望结果，由维护者跟进处理。读者有需求或遇到知识库有不合理的地方，请立即在 Git 仓库提 Issue，帮助我们建设更好的知识库。
