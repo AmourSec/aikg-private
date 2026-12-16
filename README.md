@@ -1,8 +1,7 @@
 # 部门知识库（内网知识库改造打样）
 
-本仓库是部门知识库的**唯一事实源**（Git 仓库），以 MkDocs 静态站呈现，同时服务 **人** 与 **内网 AI 模型/Agent**。本仓库是按《知识库改造规划》落地的可运行打样；当前通过 GitHub 私有仓库 + GitHub Pages 预览效果，正式环境将迁移到内网 Git + CI + Nginx。
+本仓库是部门知识库的**唯一事实源**（Git 仓库），以 MkDocs 静态站呈现，同时服务 **人** 与 **内网 AI 模型/Agent**。本仓库是按《知识库改造规划》落地的可运行打样；当前通过 GitHub 仓库 + GitHub Pages 预览效果，正式环境将迁移到内网 Git + CI + Nginx。
 
-- 规划文档（仓库外）：`/Users/alan/work/tmp/知识库改造规划.md`
 - **更新前必读**：给人和 AI 的规则入口是 [`docs/guidelines.md`](docs/guidelines.md)（《知识库迭代更新准则（必读）》）；AI 工具快速入口是根目录 [`AGENTS.md`](AGENTS.md)
 - 首要规则：**请总是使用 AI 工具更新本知识库**
 
