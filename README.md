@@ -64,7 +64,8 @@ authors:
 
 ## 排行榜单每日更新
 
-- `scripts/update_leaderboard.py` 从文档 front matter 汇总贡献榜、最近更新文档，并预留匿名浏览统计快照入口。
+- `scripts/update_leaderboard.py` 从文档 front matter 汇总贡献榜、最近更新文档，并预留匿名浏览统计快照入口；贡献榜与热门文章均按全部、自然月、半年度、年度统计。
+- 匿名浏览量快照路径为 `docs/assets/data/pageviews.json`（可选）：`pages` 用于全部累计，`periods.month` / `periods.half_year` / `periods.year` 分别用于自然月、半年度、年度。
 - `.github/workflows/daily-leaderboard.yml` 每日 UTC 01:00（北京时间 09:00）自动更新并提交 `docs/leaderboard.md`。
 - 匿名浏览统计服务（自托管、无需登录、按天匿名哈希去重）待后续接入；点赞/评论随统一认证（SSO）延后。
 
