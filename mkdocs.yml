@@ -57,6 +57,9 @@ nav:
   - 知识库迭代更新准则（必读）: guidelines.md
   - 新人指南:
       - 概览: onboarding/index.md
+      - 装备: onboarding/equipment/index.md
+      - 工具: onboarding/tools/index.md
+      - 流程一指禅: onboarding/process-one-pager/index.md
       - 软件团队新人指南（示例）: onboarding/software-team.md
       - 硬件团队新人指南（示例）: onboarding/hardware-team.md
   - 知识资料:

@@ -13,6 +13,12 @@ updated: 2026-12-16
 
 > 新人指南只写导读、路径与链接；具体业务知识正文放在 [知识资料](../knowledge/index.md)，不重复维护两份内容。
 
+## 二级目录导航
+
+- [装备](equipment/index.md)：入职与研发所需的装备清单、领取与配置指引
+- [工具](tools/index.md)：常用研发、协作与效率工具及使用指引
+- [流程一指禅](process-one-pager/index.md)：常用流程一页速查
+
 ## 团队导航
 
 - [软件团队（示例）](software-team.md)

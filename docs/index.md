@@ -34,7 +34,7 @@ updated: 2026-12-16
 
 | 目录 | 导航名 | 说明 |
 |---|---|---|
-| [onboarding/](onboarding/index.md) | 新人指南 | 每团队一篇：技术栈、应知应会、学习路径、教程链接 |
+| [onboarding/](onboarding/index.md) | 新人指南 | 二级目录：装备、工具、流程一指禅；每团队一篇：技术栈、应知应会、学习路径、教程链接 |
 | [knowledge/](knowledge/index.md) | 知识资料 | 技术知识与教程正文 |
 | [business-materials/](business-materials/index.md) | 业务资料 | 按技术/项目归档的业务材料与检索文档 |
 | [insights/](insights/index.md) | 前沿洞察 | SOTA模型趋势、场景负载洞察、技术洞察 |

@@ -153,9 +153,12 @@ Use this file as a compact ingestion target when an AI system cannot crawl the f
 - modeling-simulation/index.md - 建模仿真
 - modeling-simulation/workload-chips/index.md - 负载定义芯片
 - modeling-simulation/workload-systems/index.md - 负载定义系统
+- onboarding/equipment/index.md - 装备
 - onboarding/hardware-team.md - 硬件团队新人指南（示例）
 - onboarding/index.md - 新人指南
+- onboarding/process-one-pager/index.md - 流程一指禅
 - onboarding/software-team.md - 软件团队新人指南（示例）
+- onboarding/tools/index.md - 工具
 - patents/index.md - 专利技术
 - patents/non-standard-patents/index.md - 非标准专利
 - patents/standard-patents/index.md - 标准专利
@@ -201,7 +204,7 @@ updated: 2026-12-16
 
 | 目录 | 导航名 | 说明 |
 |---|---|---|
-| [onboarding/](onboarding/index.md) | 新人指南 | 每团队一篇：技术栈、应知应会、学习路径、教程链接 |
+| [onboarding/](onboarding/index.md) | 新人指南 | 二级目录：装备、工具、流程一指禅；每团队一篇：技术栈、应知应会、学习路径、教程链接 |
 | [knowledge/](knowledge/index.md) | 知识资料 | 技术知识与教程正文 |
 | [business-materials/](business-materials/index.md) | 业务资料 | 按技术/项目归档的业务材料与检索文档 |
 | [insights/](insights/index.md) | 前沿洞察 | SOTA模型趋势、场景负载洞察、技术洞察 |
@@ -102142,7 +102145,7 @@ updated: 2026-12-16
 | `docs/index.md` | 首页 | 站点首页：新人入口、内容入口与更新准则展示 |
 | `docs/leaderboard.md` | 排行榜单 | 与一级目录同级，每日自动更新；排在首页之后 |
 | `docs/guidelines.md` | 知识库迭代更新准则（必读） | 本文件；排在排行榜单之后 |
-| `docs/onboarding/` | 新人指南 | 每个团队一篇 Markdown：技术栈、应知应会、学习路径、教程链接；一级业务目录第一位 |
+| `docs/onboarding/` | 新人指南 | 二级目录：`equipment/`（装备）、`tools/`（工具）、`process-one-pager/`（流程一指禅）；每个团队一篇 Markdown：技术栈、应知应会、学习路径、教程链接；一级业务目录第一位 |
 | `docs/knowledge/` | 知识资料 | 技术知识与教程正文；保留原编号子目录 |
 | `docs/business-materials/` | 业务资料 | 按技术名或项目名设二级目录，归档业务材料 |
 | `docs/insights/` | 前沿洞察 | 二级目录：SOTA模型趋势及架构研究、新场景应用与计算负载输入洞察、技术洞察 |
@@ -102150,6 +102153,7 @@ updated: 2026-12-16
 | `docs/modeling-simulation/` | 建模仿真 | 二级目录：负载定义系统、负载定义芯片 |
 
 - 一级目录统一使用英文目录名，站点导航显示中文标题。
+- 新人指南（`onboarding/`）下固定二级目录：`equipment/`（装备）、`tools/`（工具）、`process-one-pager/`（流程一指禅），各目录以 `index.md` 为入口页。
 - 导航顺序固定为：**首页 → 排行榜单 → 知识库迭代更新准则（必读）→ 新人指南 → 知识资料 → 业务资料 → 前沿洞察 → 专利技术 → 建模仿真**。
 - 左侧大纲导航每一级目录默认折叠，单击展开/收起。
 
@@ -102583,6 +102587,33 @@ updated: 2026-12-16
 
 ---
 
+# Document: 装备
+
+Source: docs/onboarding/equipment/index.md
+URL: http://kb.internal/onboarding/equipment/
+status: draft
+owner: 知识库维护组
+updated: 2026-12-16
+
+# 装备
+
+本目录汇总新人入职与日常研发所需的装备清单、领取方式与配置指引，按团队补充具体内容。
+
+## 内容规划
+
+- 入职装备与办公设备清单
+- 账号、权限与网络接入
+- 开发机、算力资源与环境配置
+- 装备领取、借用与归还流程
+
+## 相关链接
+
+- [新人指南](../index.md)
+- [工具](../tools/index.md)
+- [流程一指禅](../process-one-pager/index.md)
+
+---
+
 # Document: 硬件团队新人指南（示例）
 
 Source: docs/onboarding/hardware-team.md
@@ -102648,6 +102679,12 @@ updated: 2026-12-16
 
 > 新人指南只写导读、路径与链接；具体业务知识正文放在 [知识资料](../knowledge/index.md)，不重复维护两份内容。
 
+## 二级目录导航
+
+- [装备](equipment/index.md)：入职与研发所需的装备清单、领取与配置指引
+- [工具](tools/index.md)：常用研发、协作与效率工具及使用指引
+- [流程一指禅](process-one-pager/index.md)：常用流程一页速查
+
 ## 团队导航
 
 - [软件团队（示例）](software-team.md)
@@ -102658,6 +102695,34 @@ updated: 2026-12-16
 1. 找到你所在团队的新人指南，按顺序浏览“应知应会”和“学习路径”。
 2. 点击教程链接进入知识资料对应文章学习。
 3. 有疑问或发现缺失，使用 AI 工具按 [知识库迭代更新准则（必读）](../guidelines.md) 更新并提交 MR。
+
+---
+
+# Document: 流程一指禅
+
+Source: docs/onboarding/process-one-pager/index.md
+URL: http://kb.internal/onboarding/process-one-pager/
+status: draft
+owner: 知识库维护组
+updated: 2026-12-16
+
+# 流程一指禅
+
+本目录用“一页速查”的方式沉淀新人最常用的流程：步骤、负责人、所需材料与入口链接，尽量一页讲清。
+
+## 内容规划
+
+- 入职与权限申请流程
+- 需求、开发、评审与发布流程
+- 文档更新与知识库提需求流程
+- 常见流程问题速查
+
+## 相关链接
+
+- [新人指南](../index.md)
+- [装备](../equipment/index.md)
+- [工具](../tools/index.md)
+- [知识库迭代更新准则（必读）](../../guidelines.md)
 
 ---
 
@@ -102709,6 +102774,33 @@ updated: 2026-12-16
 
 - 文档 owner：软件团队（示例）
 - 更新时间：2026-12-16
+
+---
+
+# Document: 工具
+
+Source: docs/onboarding/tools/index.md
+URL: http://kb.internal/onboarding/tools/
+status: draft
+owner: 知识库维护组
+updated: 2026-12-16
+
+# 工具
+
+本目录汇总部门常用研发、协作与效率工具，以及安装配置、基本用法和常见问题入口。
+
+## 内容规划
+
+- 代码托管、CI 与项目管理工具
+- 开发调试、性能分析与仿真工具
+- 文档协作与知识库维护工具
+- 工具安装、配置与问题排查
+
+## 相关链接
+
+- [新人指南](../index.md)
+- [装备](../equipment/index.md)
+- [流程一指禅](../process-one-pager/index.md)
 
 ---
 
