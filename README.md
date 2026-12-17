@@ -25,7 +25,7 @@ docs/
     ├── images/               # 图片资源
     ├── javascripts/          # 本地 mermaid 等静态资源
     ├── stylesheets/          # 样式
-    └── materials/            # PPT/PDF 等二进制材料原件（不进入导航）
+    └── materials/            # 小体积示例/配套材料（不进入导航；大文件优先用 OneBox 等共享链接）
 ```
 
 目录名使用英文，站点左侧导航显示中文；各级目录默认折叠、单击展开。站点已移除 GitHub Pages 外链评论、GoatCounter、外部字体等公网依赖，字体与 mermaid 均本地化。

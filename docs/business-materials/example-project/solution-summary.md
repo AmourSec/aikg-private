@@ -17,7 +17,7 @@ updated: 2026-12-16
 ## 总体方案
 
 - 统一以 Markdown 呈现文档正文，便于人和 AI 检索与引用。
-- 二进制材料集中存放于 `docs/assets/materials/`，Markdown 中使用相对链接。
+- 非纯文本附件（Word、PPT、视频等）直接在文档中贴链接；本示例的小体积示例文件存放于 `docs/assets/materials/`，实际业务材料优先使用 OneBox 等共享空间分享链接，不建议将大文件归档进 Git 仓库。
 - 相关子材料：[示例汇报材料 PDF](../../assets/materials/example-project/sample-presentation.pdf)。
 
 ## 经验与踩坑
