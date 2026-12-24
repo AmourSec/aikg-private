@@ -102516,13 +102516,13 @@ Source: docs/leaderboard.md
 URL: http://kb.internal/leaderboard/
 status: reviewed
 owner: 知识库维护组
-updated: 2026-12-23
+updated: 2026-12-24
 
 # 排行榜单
 
 本页面与一级目录同级，由定时任务**每日自动更新**。当前数据源为 Git 中 Markdown 文档的 front matter 元数据（`authors`、`updated`）与匿名浏览量快照；贡献榜和热门文章均按**全部、自然月、半年度、年度**统计。“有用”/评论等互动数据待统一认证（SSO）接入后纳入。
 
-> 更新时间：2026-12-23 14:52（UTC+8）
+> 更新时间：2026-12-24 15:00（UTC+8）
 
 ## 文档贡献榜
 
